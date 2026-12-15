@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dana Alasmari — UI/UX Designer & Front-End Developer</title>
+  <meta name="claude:search" content="A bilingual Arabic and English personal portfolio website for a UI/UX designer and front-end developer. Visitors switch the hero between a design view with redline annotations and a code view, browse case studies, and find contact links. Pale green paper look with deep pine text and a magenta accent.">
+
+  <meta name="description" content="Portfolio of Dana Alasmari, UI/UX designer and front-end developer in Jeddah.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#work" data-i18n="nav.work">Work</a>
+
+  <header class="top">
+    <a class="mark" href="index.html" aria-label="Dana Alasmari">D<span>/</span>A</a>
+    <nav aria-label="Main">
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+      <button class="lang" type="button" data-lang-toggle data-i18n="lang.switch">العربية</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="hero-switch" role="group" aria-labelledby="switch-label">
+        <span id="switch-label" class="switch-label" data-i18n="hero.toggleLabel">View my hero as</span>
+        <button type="button" data-view="design" aria-pressed="true" data-i18n="hero.design">Design</button>
+        <button type="button" data-view="code" aria-pressed="false" data-i18n="hero.code">Code</button>
+      </div>
+
+      <div class="stage" data-mode="design">
+        <!-- Design view: the name, marked up the way a designer annotates a frame -->
+        <div class="view view-design">
+          <div class="frame">
+            <span class="spec spec-type">H1 / Readex Pro / 600</span>
+            <h1 id="hero-name" data-i18n="hero.name">Dana Alasmari</h1>
+            <i class="handle h1"></i><i class="handle h2"></i><i class="handle h3"></i><i class="handle h4"></i>
+          </div>
+          <div class="gap" aria-hidden="true"><span>24</span></div>
+          <p class="role" data-i18n="hero.role">UI/UX designer &amp; front-end developer</p>
+          <div class="swatches" aria-hidden="true">
+            <span><b style="background:#14302A"></b>#14302A</span>
+            <span><b style="background:#EEF2EF"></b>#EEF2EF</span>
+            <span><b style="background:#E0457B"></b>#E0457B</span>
+          </div>
+        </div>
+
+        <!-- Code view: the same hero, written as a component -->
+        <div class="view view-code" dir="ltr" aria-hidden="true">
+<pre><code><span class="t">&lt;Hero</span>
+  <span class="a">name</span>=<span class="s" data-code-name>"Dana Alasmari"</span>
+  <span class="a">role</span>={[<span class="s">"UI/UX designer"</span>, <span class="s">"front-end developer"</span>]}
+  <span class="a">basedIn</span>=<span class="s">"Jeddah"</span>
+  <span class="a">languages</span>={[<span class="s">"ar"</span>, <span class="s">"en"</span>]}
+  <span class="a">stack</span>={[<span class="s">"Figma"</span>, <span class="s">"React"</span>, <span class="s">"FastAPI"</span>]}
+<span class="t">/&gt;</span></code></pre>
+        </div>
+      </div>
+
+      <p class="lede" data-i18n="hero.lede">I design interfaces, then build them. Based in Jeddah, with hands-on experience designing for hospitals and healthcare systems.</p>
+      <div class="actions">
+        <a class="btn primary" href="#work" data-i18n="hero.work">See my work</a>
+        <a class="btn" data-link="cv" href="assets/Dana_Alasmari_CV.pdf" download data-i18n="hero.cv">Download CV</a>
+      </div>
+    </section>
+
+    <section class="highlights" aria-labelledby="high-title">
+      <h2 id="high-title" data-i18n="high.title">Highlights</h2>
+      <ul class="high" data-highlights></ul>
+    </section>
+
+    <section id="work" class="work" aria-labelledby="work-title">
+      <h2 id="work-title" data-i18n="work.title">Selected work</h2>
+      <ol class="projects" data-projects></ol>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <h2 id="about-title" data-i18n="about.title">About</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p data-i18n="about.body1"></p>
+          <p data-i18n="about.body2"></p>
+        </div>
+        <div class="skills">
+          <div>
+            <h3 data-i18n="skills.design">Design</h3>
+            <ul data-skills="design"></ul>
+          </div>
+          <div>
+            <h3 data-i18n="skills.code">Code</h3>
+            <ul data-skills="code" dir="ltr"></ul>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="exp-title" data-i18n="exp.title">Experience</h3>
+      <ol class="exp" data-exp></ol>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" data-i18n="contact.title">Get in touch</h2>
+      <p data-i18n="contact.body"></p>
+      <a class="email" data-link="email" href="mailto:dalasmari703@gmail.com">dalasmari703@gmail.com</a>
+      <div class="socials">
+        <a data-link="linkedin" href="https://www.linkedin.com/in/dana-alasmari-" target="_blank" rel="noopener">LinkedIn</a>
+        <a data-link="github" href="https://github.com/Da1423" target="_blank" rel="noopener">GitHub</a>
+        <a data-link="cv" href="assets/Dana_Alasmari_CV.pdf" download data-i18n="hero.cv">Download CV</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot"><p data-i18n="footer"></p></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
