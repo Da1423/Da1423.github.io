@@ -8,7 +8,7 @@ window.SITE = {
   links: {
     email: "dalasmari703@gmail.com",
     linkedin: "https://www.linkedin.com/in/dana-alasmari-",
-    github: null,
+    github: "https://github.com/Da1423",
     cv: "assets/Dana_Alasmari_CV.pdf"
   },
 
